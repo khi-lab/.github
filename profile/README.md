@@ -4,30 +4,31 @@
 
 # KHI-LAB
 
-**Laboratoire de recherche et développement en génie logiciel.**
-*Des solutions qui simplifient le travail.*
+[![Website](https://img.shields.io/badge/Website-khi--lab.com-0F2E2A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khi-lab.com)
+[![Email](https://img.shields.io/badge/Email-contact%40khi--lab.com-D9A441?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@khi-lab.com)
+[![GitHub followers](https://img.shields.io/github/followers/khi-lab?style=for-the-badge&logo=github&label=Follow)](https://github.com/khi-lab)
+[![Location](https://img.shields.io/badge/Location-Montr%C3%A9al%2C%20Canada-0F2E2A?style=for-the-badge&logo=googlemaps&logoColor=white)](https://khi-lab.com)
 
-Nous transformons les défis opérationnels réels en solutions logicielles utiles, accessibles et durables : des solutions pensées autour des personnes, pour simplifier le travail et ouvrir de nouvelles possibilités.
+**Software research & development laboratory.**
+*Solutions that simplify work.*
 
-### Ce que nous faisons
+We turn real operational challenges into useful, accessible and lasting software solutions — designed around people, to simplify work and open new possibilities.
 
-- **Logiciels sur mesure** — des applications et des plateformes conçues autour de vos besoins réels.
-- **Automatisation** — moins de tâches répétitives, plus de temps pour ce qui compte vraiment.
-- **Intégrations & recherche** — des systèmes connectés et des technologies choisies avec précision.
+### What we do
 
-### Notre approche
+- **Custom software** — applications and platforms designed around your real needs.
+- **Automation** — fewer repetitive tasks, more time for what truly matters.
+- **Integrations & research** — connected systems and carefully chosen technologies.
 
-Comprendre → Concevoir → Construire → Accompagner.
+### Our approach
 
-La technologie doit s'adapter à l'humain. Pas l'inverse. Nous comprenons d'abord le problème. Nous construisons ensuite la solution juste.
+Understand → Design → Build → Support.
 
-### Nous joindre
+Technology should adapt to people. Not the other way around. We first understand the problem. Then we build the right solution.
+
+### Get in touch
 
 - 🌐 [khi-lab.com](https://khi-lab.com)
 - ✉️ contact@khi-lab.com
 
 *Montréal, Canada.*
-
----
-
-*KHI-LAB is a software research & development lab. We build simple, useful and accessible software — technology that adapts to people, not the other way around.*
